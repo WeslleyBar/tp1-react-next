@@ -1,0 +1,3 @@
+:root { color-scheme: light; }
+body { background: #f8f9fa; }
+.product-image { height: 220px; object-fit: cover; }

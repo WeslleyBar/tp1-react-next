@@ -5,11 +5,10 @@ export interface ProductPhoto {
 
 export interface Product {
   id: string;
-  fotos: ProductPhoto[];
   nome: string;
-  preco: string;
-  desconto: number;
+  preco: number;
   descricao: string;
-  vendido: string;
-  usuario_id: string;
+  vendido?: boolean;
+  usuario_id?: string;
+  fotos: ProductPhoto[];
 }

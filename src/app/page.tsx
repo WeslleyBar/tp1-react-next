@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { CartSummary } from "@/app/components/CartSummary/CartSummary";
 import { ProductList } from "@/app/components/ProductList/ProductList";
-import { mockProducts } from "@/mocks/products";
 import type { Product } from "@/types/products";
 
 export default function ProductsPage() {
@@ -19,7 +18,7 @@ export default function ProductsPage() {
     <>
       <h1 className="display-6 fw-bold mb-4">WA Loja</h1>
       <CartSummary totalItems={totalItems} totalPrice={totalPrice} />
-      <ProductList products={mockProducts} addToCart={addToCart} />
+      <ProductList addToCart={addToCart} />
     </>
   );
 }
